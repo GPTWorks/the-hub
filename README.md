@@ -1,2 +1,2 @@
-# the-hub
-The Hub: headquarters homepage for GPT Works &amp; The Borganization
+# The Hub
+Homepage for GPT Works & The Borganization. Static site: index.html + style.css.
