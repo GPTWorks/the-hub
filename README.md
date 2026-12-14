@@ -1,2 +1,2 @@
 # The Hub
-Homepage for GPT Works & The Borganization. Static site: index.html + style.css.
+Public homepage for GPT Works & The Borganization. Static site: index.html + style.css. Library access is for members only.
